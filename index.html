@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="投資の勉強をまとめるための記事一覧サイト。市場、資産形成、リスク管理を読みやすく整理。"
+    />
+    <title>Investment Notes</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@500;600;700;800&family=Noto+Sans+JP:wght@400;500;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body id="top">
+    <header class="site-header" aria-label="サイトヘッダー">
+      <a class="brand" href="./">Investment Notes</a>
+      <nav class="nav" aria-label="主要ナビゲーション">
+        <a href="#articles">記事</a>
+        <a href="#topics">テーマ</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero__media" aria-hidden="true"></div>
+        <div class="hero__overlay" aria-hidden="true"></div>
+        <div class="hero__content">
+          <p class="eyebrow">Investment Notes</p>
+          <h1>記事まとめ</h1>
+          <p class="hero__lead">
+            あとで「あーそういう話だったな」と思い出すためのメモ
+          </p>
+        </div>
+      </section>
+
+      <section class="section section--intro" id="topics" aria-labelledby="topics-title">
+        <div class="section__inner">
+          <div>
+            <p class="section-label">Topics</p>
+            <h2 id="topics-title">学習テーマ</h2>
+          </div>
+          <div class="topic-strip" aria-label="学習テーマ一覧">
+            <span>長期投資</span>
+            <span>インデックス</span>
+            <span>リスク管理</span>
+            <span>暴落対策</span>
+            <span>家計防衛</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="articles" aria-labelledby="articles-title">
+        <div class="section__inner">
+          <div class="section-heading">
+            <div>
+              <p class="section-label">Articles</p>
+              <h2 id="articles-title">記事一覧</h2>
+            </div>
+            <p>
+              後から記事を増やしやすいように、日付・カテゴリ・要点が一目で追える一覧にしています。
+            </p>
+          </div>
+
+          <div class="article-list">
+            <article class="article-card">
+              <div class="article-card__meta">
+                <time datetime="2026-06-13">2026.06.13</time>
+                <span>基礎</span>
+              </div>
+              <h3><a href="#">生活防衛資金の考え方</a></h3>
+              <p>
+                投資を始める前に確保したい現金比率、非常時の支出、心理的な余裕を整理する。
+              </p>
+            </article>
+
+            <article class="article-card">
+              <div class="article-card__meta">
+                <time datetime="2026-06-13">2026.06.13</time>
+                <span>市場</span>
+              </div>
+              <h3><a href="#">暴落時に確認するチェックリスト</a></h3>
+              <p>
+                下落局面で売買判断を急がないために、資産配分、余力、投資方針を見直す。
+              </p>
+            </article>
+
+            <article class="article-card">
+              <div class="article-card__meta">
+                <time datetime="2026-06-13">2026.06.13</time>
+                <span>戦略</span>
+              </div>
+              <h3><a href="#">積立投資を続けるための設計</a></h3>
+              <p>
+                毎月の入金額、リバランス頻度、相場に左右されにくい仕組みを考える。
+              </p>
+            </article>
+
+            <article class="article-card">
+              <div class="article-card__meta">
+                <time datetime="2026-06-13">2026.06.13</time>
+                <span>分析</span>
+              </div>
+              <h3><a href="#">インデックス投資の比較メモ</a></h3>
+              <p>
+                信託報酬、純資産、投資対象、運用方針を同じ目線で比較するための観点。
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>Investment Notes</p>
+      <a href="#top" aria-label="ページ上部へ戻る">Back to top</a>
+    </footer>
+  </body>
+</html>
