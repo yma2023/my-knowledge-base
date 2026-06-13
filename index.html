@@ -15,6 +15,7 @@
       rel="stylesheet"
     />
     <link rel="stylesheet" href="styles.css" />
+    <script src="app.js" defer></script>
   </head>
   <body id="top">
     <header class="site-header" aria-label="サイトヘッダー">
@@ -62,55 +63,22 @@
               <h2 id="articles-title">記事一覧</h2>
             </div>
             <p>
-              後から記事を増やしやすいように、日付・カテゴリ・要点が一目で追える一覧にしています。
+              日付・カテゴリ・要点
             </p>
           </div>
 
-          <div class="article-list">
-            <article class="article-card">
-              <div class="article-card__meta">
-                <time datetime="2026-06-13">2026.06.13</time>
-                <span>基礎</span>
-              </div>
-              <h3><a href="#">生活防衛資金の考え方</a></h3>
-              <p>
-                投資を始める前に確保したい現金比率、非常時の支出、心理的な余裕を整理する。
-              </p>
-            </article>
-
-            <article class="article-card">
-              <div class="article-card__meta">
-                <time datetime="2026-06-13">2026.06.13</time>
-                <span>市場</span>
-              </div>
-              <h3><a href="#">暴落時に確認するチェックリスト</a></h3>
-              <p>
-                下落局面で売買判断を急がないために、資産配分、余力、投資方針を見直す。
-              </p>
-            </article>
-
-            <article class="article-card">
-              <div class="article-card__meta">
-                <time datetime="2026-06-13">2026.06.13</time>
-                <span>戦略</span>
-              </div>
-              <h3><a href="#">積立投資を続けるための設計</a></h3>
-              <p>
-                毎月の入金額、リバランス頻度、相場に左右されにくい仕組みを考える。
-              </p>
-            </article>
-
-            <article class="article-card">
-              <div class="article-card__meta">
-                <time datetime="2026-06-13">2026.06.13</time>
-                <span>分析</span>
-              </div>
-              <h3><a href="#">インデックス投資の比較メモ</a></h3>
-              <p>
-                信託報酬、純資産、投資対象、運用方針を同じ目線で比較するための観点。
-              </p>
-            </article>
+          <div class="article-list" data-article-list>
+            <p class="article-error">記事を読み込み中...</p>
           </div>
+        </div>
+      </section>
+
+      <section class="section article-reader" data-article-viewer hidden>
+        <div class="section__inner">
+          <button class="article-reader__back" type="button" data-article-back>
+            記事一覧へ戻る
+          </button>
+          <article data-article-shell></article>
         </div>
       </section>
     </main>
